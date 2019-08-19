@@ -1,0 +1,1 @@
+This is the basic architecture of the app showing the results of events and what actions happen due to certain events.
