@@ -5,3 +5,6 @@ Sprint review panning from different weeks.
 
 (Sprint 2) 
 ![Planning2](https://user-images.githubusercontent.com/47978328/64951246-adce4980-d87d-11e9-80e2-bd3f89cf2936.PNG)
+
+(Sprint 3)
+![Planning3](https://user-images.githubusercontent.com/47978328/66660753-107cf000-ec46-11e9-95ea-a000fca3030e.PNG)
