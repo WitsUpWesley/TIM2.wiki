@@ -18,4 +18,4 @@ Process View:
 
 The Diagram is an Activity Diagram. It explains the system processes and how they communicate with each other. It shows message flow from one activity to another.
 
-![Activity](https://user-images.githubusercontent.com/47978328/63263430-dc5e0200-c288-11e9-82c3-75e7ceb79c99.png)
+![Activity](https://user-images.githubusercontent.com/47978328/68551316-5929f380-0414-11ea-9c03-d66cedd2d8fc.png)
